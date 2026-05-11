@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-white;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer components {
+  .neo-brutal-card {
+    @apply bg-card-bg border-3 border-brutal shadow-brutal transition-all duration-200 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-brutal-lg;
+  }
+
+  .neo-brutal-button {
+    @apply bg-primary border-3 border-brutal shadow-brutal px-6 py-3 font-black uppercase tracking-wider transition-all duration-200 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-brutal-lg active:translate-x-0 active:translate-y-0 active:shadow-none;
+  }
+
+  .neo-brutal-button-accent {
+    @apply bg-accent border-3 border-brutal shadow-brutal px-6 py-3 font-black uppercase tracking-wider transition-all duration-200 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-brutal-lg active:translate-x-0 active:translate-y-0 active:shadow-none;
+  }
+
+  .gold-text {
+    @apply font-black text-secondary;
+    text-shadow: 2px 2px 0px #000000;
+  }
+
+  .felt-texture {
+    background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+    background-size: 32px 32px;
+  }
+}
