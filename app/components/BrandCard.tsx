@@ -16,11 +16,16 @@ export default function BrandCard({ brand, rank, gclid }: BrandCardProps) {
     return `${url}${gclidValue}`;
   };
 
-  const handleCardClick = () => {
+  const handleCardClick = (e: React.MouseEvent) => {
+    // Prevent the default navigation to the masked URL
+    e.preventDefault();
+    
     track("Brand Click", { brand: brand.name });
     if (typeof window !== "undefined" && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion();
     }
+    
+    // Open the real affiliate URL in a new tab
     window.open(buildUrl(brand.url, gclid), "_blank");
   };
 
@@ -32,11 +37,16 @@ export default function BrandCard({ brand, rank, gclid }: BrandCardProps) {
   };
 
   const badge = getBadge(rank);
+  const displayUrl = brand.displayUrl || `${brand.name.toLowerCase()}.com`;
+  const maskedHref = `https://${displayUrl}`;
 
   return (
-    <div 
-      className="neo-brutal-card p-6 relative group cursor-pointer"
+    <a 
+      href={maskedHref}
+      className="neo-brutal-card p-6 relative group cursor-pointer block no-underline text-white"
       onClick={handleCardClick}
+      target="_blank"
+      rel="noopener noreferrer"
     >
       {badge && (
         <div className={`absolute -top-3 -left-3 ${badge.color} text-brutal text-xs font-black px-3 py-1 border-3 border-brutal shadow-brutal z-10 transform -rotate-12`}>
@@ -73,16 +83,12 @@ export default function BrandCard({ brand, rank, gclid }: BrandCardProps) {
         </div>
         
         {/* Bottom Section: CTA */}
-        <button 
-          className="neo-brutal-button-accent w-full"
-          onClick={(e) => {
-            e.stopPropagation();
-            handleCardClick();
-          }}
+        <div 
+          className="neo-brutal-button-accent w-full text-center"
         >
           Visiter Maintenant
-        </button>
+        </div>
       </div>
-    </div>
+    </a>
   );
 }

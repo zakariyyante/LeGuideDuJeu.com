@@ -7,6 +7,7 @@ export interface Brand {
   url: string; // must end with empty trailing param like clickid=
   isMobile: boolean;
   votes: number;
+  displayUrl?: string;
 }
 
 export const brands: Brand[] = [
@@ -19,5 +20,6 @@ export const brands: Brand[] = [
     url: "https://mediaserver.entainpartners.com/renderBanner.do?zoneId=2159573&clickid=",
     isMobile: true,
     votes: 12450,
+    displayUrl: "bwin.com"
   }
 ];
