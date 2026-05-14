@@ -9,7 +9,7 @@ export default function DisclaimerPage() {
         <section className="bg-card-bg border-4 border-brutal p-8 shadow-brutal transform rotate-1">
           <h2 className="text-2xl font-black mb-4 uppercase text-primary">Divulgation d&apos;Affiliation</h2>
           <p className="text-white/80 font-bold leading-relaxed">
-            LeGuideDuJeu.com est un site de comparaison indépendant. Nous recevons des commissions de la part des entreprises que nous présentons sur notre site. Ces commissions nous permettent de maintenir notre service gratuit pour nos utilisateurs. 
+            LeGuideDuJeu.org est un site de comparaison indépendant. Nous recevons des commissions de la part des entreprises que nous présentons sur notre site. Ces commissions nous permettent de maintenir notre service gratuit pour nos utilisateurs. 
             Cependant, cela n&apos;influence pas nos évaluations. Nous nous efforçons de présenter les informations de manière objective et transparente.
           </p>
         </section>
@@ -25,7 +25,7 @@ export default function DisclaimerPage() {
         <section className="bg-card-bg border-4 border-brutal p-8 shadow-brutal transform rotate-1">
           <h2 className="text-2xl font-black mb-4 uppercase text-secondary">Responsabilité de l&apos;Utilisateur</h2>
           <p className="text-white/80 font-bold leading-relaxed">
-            L&apos;utilisation de ce site et des services tiers présentés est à vos propres risques. LeGuideDuJeu.com ne peut être tenu responsable des pertes financières ou des dommages résultant de l&apos;utilisation des plateformes recommandées. 
+            L&apos;utilisation de ce site et des services tiers présentés est à vos propres risques. LeGuideDuJeu.org ne peut être tenu responsable des pertes financières ou des dommages résultant de l&apos;utilisation des plateformes recommandées. 
             Assurez-vous de respecter les lois locales en vigueur dans votre juridiction concernant les jeux en ligne.
           </p>
         </section>

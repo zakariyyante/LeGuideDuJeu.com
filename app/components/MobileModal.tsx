@@ -74,7 +74,7 @@ export default function MobileModal({ brands, gclid }: MobileModalProps) {
 
         <footer className="p-6 border-t-4 border-brutal bg-brutal text-center">
           <p className="text-[10px] text-white font-black uppercase tracking-widest">
-            © {new Date().getFullYear()} LEGUIDEDEJEU.COM
+            © {new Date().getFullYear()} LEGUIDEDEJEU.ORG
           </p>
         </footer>
       </div>

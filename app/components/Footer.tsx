@@ -51,7 +51,7 @@ export default function Footer() {
           <div className="bg-card-bg border-3 border-brutal p-6 shadow-brutal transform -rotate-1">
             <h4 className="text-secondary font-black mb-6 uppercase tracking-widest text-sm border-b-2 border-brutal pb-2">Avertissement</h4>
             <p className="text-white/60 text-xs font-bold leading-relaxed">
-              LeGuideDuJeu.com est un portail de comparaison indépendant financé par des commissions d&apos;affiliation. 
+              LeGuideDuJeu.org est un portail de comparaison indépendant financé par des commissions d&apos;affiliation. 
               Toutes les offres sont soumises aux conditions des opérateurs respectifs. Nous encourageons le jeu responsable. 
               Regulé par l&apos;ANJ (Autorité Nationale des Jeux).
             </p>
@@ -80,7 +80,7 @@ export default function Footer() {
         </div>
 
         <p className="text-white/30 text-[10px] font-black uppercase tracking-widest text-center">
-          © {currentYear} LEGUIDEDEJEU.COM - TOUS DROITS RÉSERVÉS
+          © {currentYear} LEGUIDEDEJEU.ORG - TOUS DROITS RÉSERVÉS
         </p>
       </div>
     </footer>
