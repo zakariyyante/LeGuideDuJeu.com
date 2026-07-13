@@ -22,7 +22,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const GA_MEASUREMENT_ID = "G-XXXXXXXXXX"; // Placeholder
+  const GA_MEASUREMENT_ID = "AW-18231076894";
   const CONVERSION_LABEL = "XXXXXXXXXXXXXXX"; // Placeholder
 
   return (
